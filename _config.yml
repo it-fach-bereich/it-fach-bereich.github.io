@@ -6,3 +6,9 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
+
+defaults:
+  - scope:
+      path: "google1efd1a1cd7c844dc.html"
+    values:
+      sitemap: false
