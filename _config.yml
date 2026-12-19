@@ -1,0 +1,8 @@
+title: S. Fachmann
+description: Articles about F#, C# and .NET
+url: "https://it-fach-bereich.github.io"
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
